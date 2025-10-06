@@ -8,5 +8,6 @@ class CreateRecipes < ActiveRecord::Migration[7.0]
 
       t.timestamps
     end
+    add_index :recipes, :title
   end
 end

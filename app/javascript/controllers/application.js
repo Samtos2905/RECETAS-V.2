@@ -1,4 +1,7 @@
 import { Application } from "@hotwired/stimulus"
+import 'bootstrap';
+import '../stylesheets/application.scss';
+
 
 const application = Application.start()
 
